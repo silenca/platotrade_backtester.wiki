@@ -9,6 +9,7 @@ PLATOTRADE это WEB tool, который подсказывет трейдер
 1. fastperiod // Positive integers are accepted.
 2. slowperiod //Positive integers are accepted.
 3. signalperiod //Positive integers are accepted.
+4. interval //принимает такие значения: 30min, 1h, 2h, 4h, 1day;
 
 Также индикатор можно настраивать на часовые отрезки данных: минутные данные, пятиминутные данные, часовые, 4-х часовые, дневные и т.д.
 
